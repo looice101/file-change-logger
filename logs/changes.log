@@ -1,0 +1,24 @@
+==============================
+SESSION START | 2026-04-26 16:49:07 | User: user | Watching: ./watched
+==============================
+[2026-04-26 16:49:58] | EVENT: CREATED | FILE: test.txt | SIZE: 0 bytes | USER: user
+[2026-04-26 16:50:14] | EVENT: MODIFIED | FILE: test.txt | SIZE: 6 bytes | USER: user
+[2026-04-26 16:50:23] | EVENT: DELETED | FILE: test.txt | SIZE: N/A | USER: user
+[2026-04-26 16:50:29] | EVENT: CREATED | FILE: config.conf | SIZE: 0 bytes | USER: user
+--- SESSION STARTED: Sun Apr 26 17:43:27 EDT 2026 | User: user ---
+[2026-04-26 17:43:42] EVENT: CREATED | FILE: test.txt | USER: user
+--- SESSION STARTED: Sun Apr 26 17:51:42 EDT 2026 | User: user ---
+[2026-04-26 17:52:15] EVENT: DELETED | FILE: test.txt | USER: user
+--- SESSION STARTED: Sun Apr 26 17:55:22 EDT 2026 | User: user ---
+[2026-04-26 17:56:01] EVENT: CREATED | FILE: hello.txt | USER: user
+[2026-04-26 17:56:32] EVENT: DELETED | FILE: hello.txt | USER: user
+--- SESSION STARTED: Mon Apr 27 10:17:24 EDT 2026 | User: user ---
+[2026-04-27 10:18:53] EVENT: CREATED | FILE: test.txt | USER: user
+[2026-04-27 10:19:44] EVENT: DELETED | FILE: test.txt | USER: user
+--- SESSION STARTED: Mon Apr 27 11:20:46 EDT 2026 | User: user ---
+--- SESSION STARTED: Mon Apr 27 11:22:02 EDT 2026 | User: user ---
+--- SESSION STARTED: Mon Apr 27 11:25:06 EDT 2026 | User: user ---
+[2026-04-27 11:25:53] EVENT: CREATED | FILE: test.txt | USER: user
+[2026-04-27 11:26:26] EVENT: DELETED | FILE: test.txt | USER: user
+[2026-04-27 11:34:19] EVENT: CREATED | FILE: test.txt | USER: user
+[2026-04-27 11:34:41] EVENT: DELETED | FILE: test.txt | USER: user
